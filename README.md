@@ -34,3 +34,7 @@ No mostrar como disponibles funciones o productos que no hayan pasado pruebas re
 
 ## Publicación
 Proyecto vinculado a Cloudflare Pages como `estrategi-estudio.pages.dev`. La publicación automática se verificará tras el primer evento de push posterior a la vinculación.
+
+
+## Verificación de publicación
+- Commit de verificación para comprobar que Cloudflare Pages ejecuta un despliegue desde la rama `main` mediante la integración de GitHub.
