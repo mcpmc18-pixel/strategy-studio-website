@@ -31,3 +31,6 @@ No se requiere base de datos para esta primera versión.
 
 ## Restricción comercial
 No mostrar como disponibles funciones o productos que no hayan pasado pruebas reales. No introducir servicios de pago sin aprobación expresa.
+
+## Publicación
+Proyecto vinculado a Cloudflare Pages como `estrategi-estudio.pages.dev`. La publicación automática se verificará tras el primer evento de push posterior a la vinculación.
